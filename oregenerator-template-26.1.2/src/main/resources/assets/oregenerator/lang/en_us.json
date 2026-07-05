@@ -1,0 +1,13 @@
+{
+  "itemGroup.oregenerator": "Example Mod Tab",
+  "block.oregenerator.example_block": "Example Block",
+  "item.oregenerator.example_item": "Example Item",
+
+  "oregenerator.configuration.title": "ore generator Configs",
+  "oregenerator.configuration.section.oregenerator.common.toml": "ore generator Configs",
+  "oregenerator.configuration.section.oregenerator.common.toml.title": "ore generator Configs",
+  "oregenerator.configuration.items": "Item List",
+  "oregenerator.configuration.logDirtBlock": "Log Dirt Block",
+  "oregenerator.configuration.magicNumberIntroduction": "Magic Number Text",
+  "oregenerator.configuration.magicNumber": "Magic Number"
+}
